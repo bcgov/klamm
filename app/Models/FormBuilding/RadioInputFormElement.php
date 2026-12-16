@@ -119,8 +119,8 @@ class RadioInputFormElement extends Model
             'label_position' => 'right',
             'orientation' => 'vertical',
             'options' => [
-                ['label' => 'True', 'value' => 'true'],
-                ['label' => 'False', 'value' => 'false'],
+                ['label' => 'Yes', 'value' => 'true'],
+                ['label' => 'No', 'value' => 'false'],
             ],
         ];
     }
